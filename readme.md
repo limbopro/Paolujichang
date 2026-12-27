@@ -65,10 +65,11 @@
 
 📢 **投稿注意**：欢迎在此**查看或提交 Issue** → https://github.com/limbopro/paolujichang/issues
 
-如条件允许，**请优先提交 Issue**，方便其他受影响用户（乃至机场🐽）参与反馈、补充信息及后续进展；也可以投稿至电报机器人 🤖 [@limboprobot](https://t.me/limboprobot)。
+✅ 为便于集中及时反馈问题，方便其他受影响用户（乃至机场🐽）参与反馈、补充信息及后续进展，请先至 https://github.com/limbopro/Paolujichang/issues 的搜索框搜索（机场名）看看是否**已有相关机场 issue** ，可在已有 issue 内留言反馈。如**已有相关机场 issue** 最后回复时间距离当前时间较为久远，过时，可再决定创建新的 issue。
+
+也可以投稿至电报机器人 🤖 [@limboprobot](https://t.me/limboprobot) https://t.me/limboprobot 。  
 
 ⚠️ 对于 Issues 及其回复↩️中可能存在的**推广、投机、引流**等行为，以及与**本计划（跑路机场合集）主题**无关的内容，请注意鉴别。一经发现，管理员将视情节进行**隐藏或删除**处理，由此可能带来的“不便”，敬请谅解。
-
 
 TG用户可以**关注我们的频道**：  
 电报频道：[机场情报(新)](https://t.me/airportbbq1) ————机场各类情报ℹ️更新   
@@ -79,8 +80,6 @@ TG用户可以**关注我们的频道**：
 
 ### ⚠️ 提交 Issue 前请先确认
 
-
-✅ 为便于集中及时反馈问题，请先至 https://github.com/limbopro/Paolujichang/issues 的搜索框搜索看看是否**已有相关机场 issue** ，可在已有 issue 内留言反馈。如**已有相关机场 issue** 最后回复时间距离当前时间较为久远，过时，可再决定创建新 issue。
 
 🔔 如果**问题出现时间尚未超过 72小时**，且此前一段时间机场表现较为稳定，建议**暂时不要急于提交 Issue**。
 
