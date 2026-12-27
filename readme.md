@@ -64,8 +64,8 @@
 TG用户可以**关注我们的频道**：  
 电报频道：[机场情报(新)](https://t.me/airportbbq1) ————机场相关各类情报ℹ️更新   
 电报频道：[毒奶博客资讯](https://t.me/limboprossr) 电报频道————毒奶博客相关资讯ℹ️更新（各类文章/IT资讯/小Tips...）  
-电报机器人🤖：[🤖](https://t.me/limboprobot)   
-邮件：service.limbopro.com@gmail.com  [✅✅日常与博主取得联系邮件或最快]
+电报机器人🤖：https://t.me/limboprobot (联系博主/简单建议/问题反馈/有趣文章或讯息投稿/...)    
+邮件：service.limbopro.com@gmail.com  (✅✅日常与博主取得联系邮件或最快)  
 
 
 ## 投稿注意
@@ -74,7 +74,7 @@ TG用户可以**关注我们的频道**：
 
 ✅ 为便于集中及时反馈问题，方便其他受影响用户（乃至机场🐽）参与反馈、补充信息及后续进展，请先至 https://github.com/limbopro/Paolujichang/issues 的搜索框搜索（机场名称）看看是否**已有相关机场 issue** ，可在已有 issue 内留言反馈。如**已有相关机场 issue** 最后回复时间距离当前时间较为久远，过时，可再决定创建新的 issue [New issue](https://github.com/limbopro/Paolujichang/issues/new/choose)。短期内相关机场的不同用户**重复提交同类型issue**，管理员或会**酌情删除**其一，**保留其一**供相关机场用户集中及时反馈；
 
-也可以投稿至电报机器人 🤖 [@limboprobot](https://t.me/limboprobot) https://t.me/limboprobot  
+也可以投稿至电报机器人 🤖： https://t.me/limboprobot   
 邮件：service.limbopro.com@gmail.com  
 
 ⚠️ 对于 Issues 及其回复↩️中可能存在的**推广、投机、引流**等行为，以及与**本计划（跑路机场合集）主题**无关的内容，请注意鉴别。一经发现，管理员将视情节进行**隐藏或删除**处理，由此可能带来的“不便”，敬请谅解。
